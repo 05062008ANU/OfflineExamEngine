@@ -1,0 +1,21 @@
+id,type,question,options,answer,marks,negative,topic,explanation
+C1,MCQ,Who developed the C programming language?,Dennis Ritchie|Bjarne Stroustrup|James Gosling|Guido van Rossum,A,1,0,History,C was developed by Dennis Ritchie
+C2,MCQ,Which symbol ends a statement in C?,semicolon|colon|comma|dot,A,1,0,Basics,C statements end with semicolon
+C3,MCQ,Which data type stores decimal values?,int|float|char|void,B,1,0,Data Types,float stores decimals
+C4,MCQ,Which function is entry point of C program?,start|main|begin|run,B,1,0,Basics,main is entry function
+C5,MCQ,Which operator gives address of variable?,*|&|%|#,B,1,0,Pointers,& gives memory address
+C6,MCQ,Which loop executes at least once?,for|while|do while|foreach,C,1,0,Loops,do while runs at least once
+C7,MCQ,Which header contains printf?,stdio.h|conio.h|string.h|math.h,A,1,0,Functions,printf is in stdio.h
+C8,MCQ,Which keyword defines constant?,const|define|static|final,A,1,0,Keywords,const defines constant
+C9,MCQ,Which symbol is used for comments?,double slash|slash star|hash|both,A,1,0,Comments,C supports comments
+C10,MCQ,Which operator is for multiplication?,plus|minus|asterisk|divide,C,1,0,Operators,* is multiplication
+C11,Short,What is C?,procedural|programming|language,procedural|programming|language,2,0,Basics,C is procedural language
+C12,Short,What is a pointer?,address|memory|variable,address|memory|variable,2,0,Pointers,Pointers store addresses
+C13,Short,What is an array?,collection|same type|elements,collection|same type|elements,2,0,Arrays,Array stores same type
+C14,Short,What is a function?,block|code|task,block|code|task,2,0,Functions,Function performs task
+C15,Short,What is recursion?,function|calls|itself,function|calls|itself,2,0,Functions,Recursion is self call
+C16,Short,What is structure?,user defined|datatype|group,user defined|datatype|group,2,0,Structures,Structure groups data
+C17,Short,What is a loop?,repeat|execution|block,repeat|execution|block,2,0,Loops,Loops repeat code
+C18,Short,What is sizeof?,memory|size|operator,memory|size|operator,2,0,Operators,sizeof gives size
+C19,Short,What is header file?,declarations|functions|macros,declarations|functions|macros,2,0,Files,Header has declarations
+C20,Short,What is dynamic memory?,malloc|runtime|memory,malloc|runtime|memory,2,0,Memory,Memory allocated at runtime

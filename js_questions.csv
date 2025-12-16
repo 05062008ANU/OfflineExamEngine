@@ -1,0 +1,21 @@
+id,type,question,options,answer,marks,negative,topic,explanation
+JS1,MCQ,JavaScript is a ___ language.,Programming|Markup|Styling|Database,A,1,0,Basics,JavaScript is a programming language
+JS2,MCQ,Which keyword is used to declare a variable?,var|int|string|declare,A,1,0,Basics,var declares variables
+JS3,MCQ,Which symbol is used for comments?,//|##|<!-- -->|,A,1,0,Basics,// is used for comments
+JS4,MCQ,Which function displays an alert?,prompt()|alert()|msg()|display(),B,1,0,Basics,alert() shows alert box
+JS5,MCQ,Which operator is used for equality?,=|==|!=|<=,B,1,0,Operators,== compares values
+JS6,MCQ,Which keyword defines a function?,method|func|function|define,C,1,0,Functions,function keyword defines functions
+JS7,MCQ,Which data type stores true/false?,Number|String|Boolean|Object,C,1,0,Data Types,Boolean stores true or false
+JS8,MCQ,Which loop runs at least once?,for|while|do-while|foreach,C,1,0,Loops,do-while executes at least once
+JS9,MCQ,Which object represents browser window?,document|screen|window|navigator,C,1,0,BOM,window object represents browser
+JS10,MCQ,Which keyword stops a loop?,exit|stop|break|end,C,1,0,Loops,break stops loop
+JS11,Short,What is JavaScript?,scripting|web|language,scripting|web|language,2,0,Basics,JavaScript is a scripting language
+JS12,Short,What is a variable?,store|value|data,store|value|data,2,0,Basics,Variables store data
+JS13,Short,What is a function?,block|code|task,block|code|task,2,0,Functions,Functions perform tasks
+JS14,Short,What is an array?,multiple|values|store,multiple|values|store,2,0,Data Types,Arrays store multiple values
+JS15,Short,What is loop?,repeat|execute|code,repeat|execute|code,2,0,Loops,Loops repeat execution
+JS16,Short,What is DOM?,document|object|model,document|object|model,2,0,DOM,DOM represents HTML structure
+JS17,Short,What is event?,action|user|trigger,action|user|trigger,2,0,Events,Events are user actions
+JS18,Short,What is conditional statement?,decision|if|else,decision|if|else,2,0,Conditions,Condition controls program flow
+JS19,Short,What is console.log?,output|debug|print,output|debug|print,2,0,Debugging,console.log prints output
+JS20,Short,What is NaN?,not|number|value,not|number|value,2,0,Data Types,NaN means Not a Number

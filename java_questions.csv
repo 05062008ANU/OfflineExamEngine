@@ -1,0 +1,21 @@
+id,type,question,options,answer,marks,negative,topic,explanation
+J1,MCQ,Which of these is not a Java feature?,Object oriented|Use of pointers|Platform independent|Secure,B,1,0,Basics,Java does not support pointers
+J2,MCQ,Which keyword is used to inherit a class in Java?,this|super|extends|implements,C,1,0,OOP,extends keyword is used for inheritance
+J3,MCQ,Which method is the entry point of a Java program?,start|main|run|init,B,1,0,Basics,Execution starts from main method
+J4,MCQ,Which data type is used to store text in Java?,String|int|boolean|char,A,1,0,Data Types,String stores text values
+J5,MCQ,Which operator compares two values?,assignment|equal equal|not equal|equals,B,1,0,Operators,double equals compares values
+J6,MCQ,Which package contains the Scanner class?,java io|java util|java lang|java net,B,1,0,Packages,Scanner belongs to java util
+J7,MCQ,Which keyword is used to create an object?,class|object|new|create,C,1,0,OOP,new keyword creates objects
+J8,MCQ,Which exception occurs when dividing by zero?,IO exception|null pointer exception|arithmetic exception|array index exception,C,1,0,Exceptions,Division by zero causes arithmetic exception
+J9,MCQ,Which access modifier allows access everywhere?,private|protected|default|public,D,1,0,Access Modifiers,public gives full access
+J10,MCQ,Which loop executes at least once?,for|while|do while|foreach,C,1,0,Loops,do while runs at least once
+J11,Short,What is Java?,object oriented|platform independent|programming,object oriented|platform independent|programming,2,0,Basics,Java is an object oriented programming language
+J12,Short,What is JVM?,java virtual machine|runtime|executes,java virtual machine|runtime|executes,2,0,JVM,JVM executes bytecode
+J13,Short,What is OOP?,object|class|inheritance,object|class|inheritance,2,0,OOP,OOP is based on objects and classes
+J14,Short,Define inheritance in Java,parent|child|extends,parent|child|extends,2,0,OOP,Inheritance allows reuse of code
+J15,Short,What is encapsulation?,data hiding|private|access,data hiding|private|access,2,0,OOP,Encapsulation hides data
+J16,Short,What is polymorphism?,many forms|overloading|overriding,many forms|overloading|overriding,2,0,OOP,Polymorphism allows multiple behaviors
+J17,Short,What is an exception?,error|runtime|handling,error|runtime|handling,2,0,Exceptions,Exception is a runtime error
+J18,Short,What is an interface?,abstract|methods|implements,abstract|methods|implements,2,0,OOP,Interface contains abstract methods
+J19,Short,What is a constructor?,initialize|object|same name,initialize|object|same name,2,0,Constructors,Constructor initializes object
+J20,Short,What is garbage collection?,memory|automatic|cleanup,memory|automatic|cleanup,2,0,Memory,Garbage collection frees unused memory

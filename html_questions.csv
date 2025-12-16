@@ -1,0 +1,21 @@
+id,type,question,options,answer,marks,negative,topic,explanation
+H1,MCQ,What does HTML stand for?,Hyper Text Markup Language|High Text Machine Language|Hyper Tool Markup Language|Home Tool Markup Language,A,1,0,Basics,HTML stands for Hyper Text Markup Language
+H2,MCQ,Which tag is used to create a hyperlink?,link tag|a tag|href tag|url tag,B,1,0,Tags,a tag is used for hyperlinks
+H3,MCQ,Which tag is used for the largest heading?,h6|h4|h1|head,C,1,0,Headings,h1 is the largest heading
+H4,MCQ,Which tag is used to insert an image?,img|image|pic|src,A,1,0,Media,img tag inserts images
+H5,MCQ,Which attribute specifies an image path?,href|link|src|path,C,1,0,Attributes,src specifies image source
+H6,MCQ,Which tag is used to create a list with bullets?,ol|ul|li|dl,B,1,0,Lists,ul creates unordered list
+H7,MCQ,Which tag is used to define a table row?,tr|td|th|table,A,1,0,Tables,tr defines table row
+H8,MCQ,Which tag is used for line break?,br|lb|break|hr,A,1,0,Formatting,br inserts line break
+H9,MCQ,Which tag is used to make text bold?,bold|b|strong|both b and strong,D,1,0,Formatting,b and strong make text bold
+H10,MCQ,Which tag contains metadata?,body|html|meta|head,D,1,0,Structure,head contains metadata
+H11,Short,What is HTML?,markup|language|web,markup|language|web,2,0,Basics,HTML is a markup language for web pages
+H12,Short,What is a tag?,element|angle brackets|html,element|angle brackets|html,2,0,Tags,Tags define HTML elements
+H13,Short,What is an attribute?,additional|information|tag,additional|information|tag,2,0,Attributes,Attributes give extra information
+H14,Short,What is a hyperlink?,link|web page|navigate,link|web page|navigate,2,0,Links,Hyperlinks connect web pages
+H15,Short,What is an unordered list?,bullet|list|items,bullet|list|items,2,0,Lists,Unordered list uses bullets
+H16,Short,What is a table?,rows|columns|data,rows|columns|data,2,0,Tables,Tables display data in rows and columns
+H17,Short,What is the use of br tag?,line break|new line,line break|new line,2,0,Formatting,br breaks the line
+H18,Short,What is the use of img tag?,display|image|web,display|image|web,2,0,Media,img displays images
+H19,Short,What is semantic HTML?,meaningful|tags|structure,meaningful|tags|structure,2,0,Advanced,Semantic tags describe meaning
+H20,Short,What is the body tag?,visible|content|page,visible|content|page,2,0,Structure,body contains visible content

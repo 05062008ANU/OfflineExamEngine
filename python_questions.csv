@@ -1,0 +1,21 @@
+id,type,question,options,answer,marks,negative,topic,explanation
+P1,MCQ,Which keyword is used to define a function in Python,def|func|function|define,A,1,0,Basics,def keyword defines functions
+P2,MCQ,Which symbol is used for comments in Python,hash|slash slash|html comment|double star,A,1,0,Basics,Hash symbol is used for comments
+P3,MCQ,Which data type stores whole numbers,int|float|string|list,A,1,0,Data Types,int type stores integers
+P4,MCQ,Which function displays output,print|output|show|display,A,1,0,Basics,print function displays output
+P5,MCQ,Which operator is used for exponentiation,double star|caret|modulus|floor divide,A,1,0,Operators,Double star performs power operation
+P6,MCQ,Which keyword is used for loop iteration,for|loop|repeat|iterate,A,1,0,Loops,for keyword is used for iteration
+P7,MCQ,Which data type is mutable,list|tuple|string|int,A,1,0,Data Types,List data type is mutable
+P8,MCQ,Which keyword is used to handle exceptions,try|catch|handle|error,A,1,0,Exceptions,try block handles exceptions
+P9,MCQ,Which function returns length of an object,len|size|count|length,A,1,0,Functions,len function returns length
+P10,MCQ,Which keyword is used to create a class,class|struct|object|define,A,1,0,OOP,class keyword defines a class
+P11,Short,What is Python,programming|language|interpreted,programming|language|interpreted,2,0,Basics,Python is an interpreted programming language
+P12,Short,What is a variable,store|value|data,store|value|data,2,0,Basics,Variable stores data value
+P13,Short,What is a list,collection|ordered|elements,collection|ordered|elements,2,0,Data Types,List is an ordered collection
+P14,Short,What is a tuple,immutable|collection|ordered,immutable|collection|ordered,2,0,Data Types,Tuple is immutable collection
+P15,Short,What is a dictionary,key|value|pairs,key|value|pairs,2,0,Data Types,Dictionary stores key value pairs
+P16,Short,What is indentation,spacing|blocks|code,spacing|blocks|code,2,0,Syntax,Indentation defines code blocks
+P17,Short,What is a function,reusable|code|block,reusable|code|block,2,0,Functions,Function is reusable block of code
+P18,Short,What is exception handling,error|runtime|handling,error|runtime|handling,2,0,Exceptions,Exception handling manages runtime errors
+P19,Short,What is a module,reusable|file|code,reusable|file|code,2,0,Modules,Module is reusable code file
+P20,Short,What is pip,package|manager|install,package|manager|install,2,0,Tools,pip manages Python packages

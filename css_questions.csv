@@ -1,0 +1,21 @@
+id,type,question,options,answer,marks,negative,topic,explanation
+C1,MCQ,What does CSS stand for?,Cascading Style Sheets|Colorful Style Sheets|Creative Style Sheets|Computer Style Sheets,A,1,0,Basics,CSS stands for Cascading Style Sheets
+C2,MCQ,Which property is used to change text color?,font color|color|text color|fgcolor,B,1,0,Text,Color property sets text color
+C3,MCQ,Which property changes background color?,bgcolor|background color|color|background,B,1,0,Background,Background color sets background
+C4,MCQ,Which symbol is used for class selector?,hash|dot|star|and,B,1,0,Selectors,Dot symbol is used for class selector
+C5,MCQ,Which symbol is used for id selector?,dot|hash|star|percent,B,1,0,Selectors,Hash symbol is used for id selector
+C6,MCQ,Which property sets font size?,text size|font style|font size|size,C,1,0,Text,Font size sets text size
+C7,MCQ,Which property adds space inside elements?,margin|padding|border|spacing,B,1,0,Box Model,Padding adds inner space
+C8,MCQ,Which property adds space outside elements?,padding|spacing|border|margin,D,1,0,Box Model,Margin adds outer space
+C9,MCQ,Which display value hides an element?,none|block|inline|hidden,A,1,0,Display,Display none hides element
+C10,MCQ,Which property is used to align text?,text align|align|float|position,A,1,0,Text,Text align aligns text
+C11,Short,What is CSS?,style|web|design,style|web|design,2,0,Basics,CSS styles web pages
+C12,Short,What is a selector?,select|element|style,select|element|style,2,0,Selectors,Selector selects elements
+C13,Short,What is class selector?,group|multiple|elements,group|multiple|elements,2,0,Selectors,Class selector targets multiple elements
+C14,Short,What is id selector?,unique|element|single,unique|element|single,2,0,Selectors,ID selector targets one element
+C15,Short,What is box model?,margin|border|padding|content,margin|border|padding|content,2,0,Box Model,Box model defines layout structure
+C16,Short,What is padding?,inside|space|element,inside|space|element,2,0,Box Model,Padding is inner space
+C17,Short,What is margin?,outside|space|element,outside|space|element,2,0,Box Model,Margin is outer space
+C18,Short,What is display property?,layout|visibility|element,layout|visibility|element,2,0,Display,Controls element display
+C19,Short,What is inline CSS?,inside|tag|style,inside|tag|style,2,0,Types,Inline CSS applied inside tag
+C20,Short,What is external CSS?,separate|file|style,separate|file|style,2,0,Types,External CSS stored in separate file
